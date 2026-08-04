@@ -1,0 +1,29 @@
+{
+  "name": "prototipo-cadastro-economico",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --open",
+    "build": "ng build",
+    "test": "ng test",
+    "build:dev": "ng build --configuration development"
+  },
+  "dependencies": {
+    "@angular/common": "^20.0.0",
+    "@angular/compiler": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
+    "@angular/router": "^20.0.0",
+    "rxjs": "^7.8.2",
+    "tslib": "^2.8.1",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^20.0.0",
+    "@angular/cli": "^20.0.0",
+    "@angular/compiler-cli": "^20.0.0",
+    "typescript": "~5.8.2"
+  },
+  "description": "Protótipo completo e navegável do Novo Cadastro Econômico da SEMFAZ São Luís"
+}
